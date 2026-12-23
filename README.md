@@ -62,3 +62,7 @@ Drop a `context.md` into any shoot folder and the app includes it in every capti
 - Ollama (optional — only for local AI backend)
 
 Recommended local models: `qwen2.5vl:7b`, `minicpm-v` — both are strong vision models optimised for image understanding at modest hardware requirements.
+
+## Support
+
+If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
